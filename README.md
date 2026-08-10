@@ -36,13 +36,15 @@ graph TB
 
     subgraph DockerHost["Docker Host（docker-compose 管理的內部網路 internal）"]
         subgraph FrontendContainer["frontend 容器"]
-            Nginx["Nginx<br/>服務靜態檔案 + /api 反向代理"]
+            Nginx["Nginx<br/>服務靜態檔案 +
+             /api 反向代理"]
         end
 
         subgraph BackendContainer["backend 容器"]
             Express["Express API Server<br/>Port 4000"]
             Auth["JWT 驗證中介層"]
-            Routes["路由：auth / materials / molds / products / production"]
+            Routes["路由：auth / materials / molds 
+            / products / production"]
         end
 
         subgraph DBContainer["db 容器（不對外開放 port，僅內部網路可見）"]
