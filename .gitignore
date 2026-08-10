@@ -1,0 +1,21 @@
+# 環境變數／機密 — 絕對不可推上 Git 雲端倉庫
+.env
+backend/.env
+**/*.env
+!.env.example
+!**/.env.example
+
+# 依賴與建置產物
+node_modules/
+dist/
+build/
+
+# 測試產物
+e2e/test-results/
+e2e/playwright-report/
+e2e/screenshots/
+
+# 系統
+.DS_Store
+*.log
+npm-debug.log*
