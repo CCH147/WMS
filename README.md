@@ -43,8 +43,8 @@ graph TB
         subgraph BackendContainer["backend 容器"]
             Express["Express API Server<br/>Port 4000"]
             Auth["JWT 驗證中介層"]
-            Routes["路由：auth / materials / molds 
-            / products / production"]
+            Routes["路由：auth / materials 
+            / molds / products / production"]
         end
 
         subgraph DBContainer["db 容器（不對外開放 port，僅內部網路可見）"]
